@@ -1,0 +1,1 @@
+# Optymalizacja kodu na różne architektury
