@@ -1,0 +1,52 @@
++---------+------------------------------------+--------------+--------+
+| Program | Wariant                            | Czas [s]     | Status |
++---------+------------------------------------+--------------+--------+
+| chol1   | no-O2                              | 2.408702e+01 | OK     |
+| chol1   | O2                                 | 7.328214e+00 | OK     |
+| chol1   | no-O2 + march=native               | 2.347822e+01 | OK     |
+| chol1   | O2 + march=native                  | 8.312180e+00 | OK     |
+| chol1   | no-O2 + mfma                       | 2.788533e+01 | OK     |
+| chol1   | O2 + mfma                          | 8.846970e+00 | OK     |
+| chol1   | no-O2 + march=native + mfma        | 3.533810e+01 | OK     |
+| chol1   | O2 + march=native + mfma           | 1.270051e+01 | OK     |
+| chol2   | no-O2                              | 2.135758e+01 | OK     |
+| chol2   | O2                                 | 7.578298e+00 | OK     |
+| chol2   | no-O2 + march=native               | 2.032765e+01 | OK     |
+| chol2   | O2 + march=native                  | 8.090225e+00 | OK     |
+| chol2   | no-O2 + mfma                       | 2.040696e+01 | OK     |
+| chol2   | O2 + mfma                          | 8.300288e+00 | OK     |
+| chol2   | no-O2 + march=native + mfma        | 2.218619e+01 | OK     |
+| chol2   | O2 + march=native + mfma           | 8.514201e+00 | OK     |
+| chol3   | no-O2                              | 1.382251e+01 | OK     |
+| chol3   | O2                                 | 6.333082e+00 | OK     |
+| chol3   | no-O2 + march=native               | 1.338456e+01 | OK     |
+| chol3   | O2 + march=native                  | 6.972146e+00 | OK     |
+| chol3   | no-O2 + mfma                       | 1.346166e+01 | OK     |
+| chol3   | O2 + mfma                          | 6.915122e+00 | OK     |
+| chol3   | no-O2 + march=native + mfma        | 1.473298e+01 | OK     |
+| chol3   | O2 + march=native + mfma           | 7.878155e+00 | OK     |
+| chol4   | no-O2                              | 1.423418e+01 | OK     |
+| chol4   | O2                                 | 6.162011e+00 | OK     |
+| chol4   | no-O2 + march=native               | 1.537143e+01 | OK     |
+| chol4   | O2 + march=native                  | 6.526156e+00 | OK     |
+| chol4   | no-O2 + mfma                       | 1.556829e+01 | OK     |
+| chol4   | O2 + mfma                          | 9.018720e+00 | OK     |
+| chol4   | no-O2 + march=native + mfma        | 1.403861e+01 | OK     |
+| chol4   | O2 + march=native + mfma           | 6.006383e+00 | OK     |
+| chol5   | no-O2                              | 2.280979e+01 | OK     |
+| chol5   | O2                                 | 7.185831e+00 | OK     |
+| chol5   | no-O2 + march=native               | 2.225382e+01 | OK     |
+| chol5   | O2 + march=native                  | 7.020271e+00 | OK     |
+| chol5   | no-O2 + mfma                       | 2.207664e+01 | OK     |
+| chol5   | O2 + mfma                          | 6.968522e+00 | OK     |
+| chol5   | no-O2 + march=native + mfma        | 2.238451e+01 | OK     |
+| chol5   | O2 + march=native + mfma           | 7.532608e+00 | OK     |
+| chol6   | no-O2 + mavx                       | 9.844623e+00 | OK     |
+| chol6   | O2 + mavx                          | 5.531029e+00 | OK     |
+| chol6   | no-O2 + march=native + mavx        | 8.987006e+00 | OK     |
+| chol6   | O2 + march=native + mavx           | 5.206496e+00 | OK     |
+| chol6   | no-O2 + mfma + mavx                | 8.768592e+00 | OK     |
+| chol6   | O2 + mfma + mavx                   | 5.191800e+00 | OK     |
+| chol6   | no-O2 + march=native + mfma + mavx | 8.835607e+00 | OK     |
+| chol6   | O2 + march=native + mfma + mavx    | 5.541174e+00 | OK     |
++---------+------------------------------------+--------------+--------+

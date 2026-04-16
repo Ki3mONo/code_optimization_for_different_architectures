@@ -1,0 +1,49 @@
+program,variant,time_seconds,status
+chol1,no-O2,2.408702000000e+01,OK
+chol1,O2,7.328214000000e+00,OK
+chol1,no-O2 + march=native,2.347822000000e+01,OK
+chol1,O2 + march=native,8.312180000000e+00,OK
+chol1,no-O2 + mfma,2.788533000000e+01,OK
+chol1,O2 + mfma,8.846970000000e+00,OK
+chol1,no-O2 + march=native + mfma,3.533810000000e+01,OK
+chol1,O2 + march=native + mfma,1.270051000000e+01,OK
+chol2,no-O2,2.135758000000e+01,OK
+chol2,O2,7.578298000000e+00,OK
+chol2,no-O2 + march=native,2.032765000000e+01,OK
+chol2,O2 + march=native,8.090225000000e+00,OK
+chol2,no-O2 + mfma,2.040696000000e+01,OK
+chol2,O2 + mfma,8.300288000000e+00,OK
+chol2,no-O2 + march=native + mfma,2.218619000000e+01,OK
+chol2,O2 + march=native + mfma,8.514201000000e+00,OK
+chol3,no-O2,1.382251000000e+01,OK
+chol3,O2,6.333082000000e+00,OK
+chol3,no-O2 + march=native,1.338456000000e+01,OK
+chol3,O2 + march=native,6.972146000000e+00,OK
+chol3,no-O2 + mfma,1.346166000000e+01,OK
+chol3,O2 + mfma,6.915122000000e+00,OK
+chol3,no-O2 + march=native + mfma,1.473298000000e+01,OK
+chol3,O2 + march=native + mfma,7.878155000000e+00,OK
+chol4,no-O2,1.423418000000e+01,OK
+chol4,O2,6.162011000000e+00,OK
+chol4,no-O2 + march=native,1.537143000000e+01,OK
+chol4,O2 + march=native,6.526156000000e+00,OK
+chol4,no-O2 + mfma,1.556829000000e+01,OK
+chol4,O2 + mfma,9.018720000000e+00,OK
+chol4,no-O2 + march=native + mfma,1.403861000000e+01,OK
+chol4,O2 + march=native + mfma,6.006383000000e+00,OK
+chol5,no-O2,2.280979000000e+01,OK
+chol5,O2,7.185831000000e+00,OK
+chol5,no-O2 + march=native,2.225382000000e+01,OK
+chol5,O2 + march=native,7.020271000000e+00,OK
+chol5,no-O2 + mfma,2.207664000000e+01,OK
+chol5,O2 + mfma,6.968522000000e+00,OK
+chol5,no-O2 + march=native + mfma,2.238451000000e+01,OK
+chol5,O2 + march=native + mfma,7.532608000000e+00,OK
+chol6,no-O2 + mavx,9.844623000000e+00,OK
+chol6,O2 + mavx,5.531029000000e+00,OK
+chol6,no-O2 + march=native + mavx,8.987006000000e+00,OK
+chol6,O2 + march=native + mavx,5.206496000000e+00,OK
+chol6,no-O2 + mfma + mavx,8.768592000000e+00,OK
+chol6,O2 + mfma + mavx,5.191800000000e+00,OK
+chol6,no-O2 + march=native + mfma + mavx,8.835607000000e+00,OK
+chol6,O2 + march=native + mfma + mavx,5.541174000000e+00,OK
