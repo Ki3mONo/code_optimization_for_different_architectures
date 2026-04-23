@@ -1,0 +1,21 @@
+# started on Thu Apr 23 00:22:26 2026
+
+
+ Performance counter stats for './normalize6 test/input_100MB.txt' (3 runs):
+
+          1 769,46 msec task-clock:u                                                            ( +-  2,87% )
+     4 055 193 910      cpu_atom/cycles/u                                                       ( +-  0,96% )  (54,43%)
+     3 505 967 435      cpu_core/cycles/u                                                       ( +-  1,87% )  (85,83%)
+     5 837 969 360      cpu_atom/instructions/u                                                 ( +-  1,31% )  (54,43%)
+     5 351 985 684      cpu_core/instructions/u                                                 ( +-  3,07% )  (85,83%)
+         9 395 137      cpu_atom/cache-references/u                                             ( +-  7,01% )  (54,43%)
+        12 211 439      cpu_core/cache-references/u                                             ( +-  3,58% )  (85,83%)
+         5 273 891      cpu_atom/cache-misses/u                                                 ( +-  4,47% )  (54,43%)
+         6 363 252      cpu_core/cache-misses/u                                                 ( +-  3,30% )  (85,83%)
+     1 527 351 317      cpu_atom/branches/u                                                     ( +-  2,18% )  (54,43%)
+     1 558 570 775      cpu_core/branches/u                                                     ( +-  3,48% )  (85,83%)
+        34 180 032      cpu_atom/branch-misses/u                                                ( +-  3,49% )  (54,43%)
+        49 503 673      cpu_core/branch-misses/u                                                ( +-  4,43% )  (85,83%)
+
+           0,86426 +- 0,00982 seconds time elapsed  ( +-  1,14% )
+
