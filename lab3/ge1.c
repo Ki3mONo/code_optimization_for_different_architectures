@@ -48,7 +48,14 @@ int main(int argc, const char *argv[])
     int i, j, k, iret;
     double dtime;
     int SIZE = atoi(argv[1]);
-    double matrix[SIZE][SIZE]; // TODO - make near optimal dynamic allocation
+
+    double **matrix = (double **)malloc((size_t)SIZE * sizeof(double *));
+    double *matrix_ = (double *)malloc((size_t)SIZE * (size_t)SIZE * sizeof(double));
+    for (i = 0; i < SIZE; i++)
+    {
+        matrix[i] = matrix_ + i * SIZE;
+    }
+
     srand(1);
     for (i = 0; i < SIZE; i++)
     {
@@ -76,5 +83,7 @@ int main(int argc, const char *argv[])
     printf("Check: %le \n", check);
     fflush(stdout);
 
+    free(matrix);
+    free(matrix_);
     return iret;
 }
