@@ -39,4 +39,6 @@ for x in $(seq 100 100 2000); do
     fi
 done
 
+rm -f ./a.out
+
 echo "Check: $LAST_CHECK"
